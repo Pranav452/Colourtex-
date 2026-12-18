@@ -2,6 +2,7 @@ import Image from "next/image"
 import Link from "next/link"
 
 import { AnimatedThemeToggle } from "@/components/theme-toggle"
+import { PoweredByNeev } from "@/components/powered-by-neev"
 import { logout } from "@/app/login/actions"
 import { getSession } from "@/lib/auth"
 import { fmtDate } from "@/lib/stats"
@@ -33,6 +34,8 @@ export async function SiteHeader() {
             </span>
           </span>
         </Link>
+
+        <PoweredByNeev />
 
         <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
           {session && (
